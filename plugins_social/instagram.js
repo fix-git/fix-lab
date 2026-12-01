@@ -1,12 +1,14 @@
-/*
+// plugins_social/instagram.js
+
+  /*
  * Instagram Media Downloader
  * Developer: Fix/Bmg
- * WhatsApp Channel:
- * https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M
- * Telegram Channel:
- * https://t.me/bmg_Inc
- * GitHub:
- * https://github.com/fix-git
+ * WhatsApp Channel :
+ * [ https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M ]
+ * Telegram Channel :
+ * [ https://t.me/bmg_Inc ]
+ * GitHub :
+ * [ https://github.com/fix-git ]
  */
 
 import fs from 'node:fs/promises';
