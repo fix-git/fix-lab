@@ -1,4 +1,4 @@
-// plugins/pinterest.js
+// social_plugins/pinterest.js
 
 /*
  * Pinterest Media Downloader
