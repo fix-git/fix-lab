@@ -1,4 +1,4 @@
-// social_plugins/facebook.js
+// plugins_social/facebook.js
 
   /*
  * Facebook Media Downloader
