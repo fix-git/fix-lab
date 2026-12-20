@@ -2,34 +2,22 @@
 
 <div align="center">
 
-<a href="../README.md"><img src="../docs/assets/mark.svg" width="120" alt="Fix Lab" /></a>
+[**◇　🔬　◇**](../README.md)
 
 # Social Plugins
 
 **WhatsApp Bots · Media Search**<br/>
 **Downloads · Interactive Menus**
 
-[![Plugins](https://img.shields.io/badge/Plugins-5_modules-207bd6?logo=github)](#integration)
-[![Command names](https://img.shields.io/badge/Commands-16_names-149e84)](#commands)<br/>
-[![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](../LICENSE)
-[![Report issue](https://img.shields.io/badge/GitHub-Report_issue-e05d62?logo=github)](https://github.com/fix-git/fix-lab/issues/new)
+[`5 plugins`](#integration)　[`16 commands & aliases`](#commands)　[`MIT`](../LICENSE)
 
-![Node.js](https://img.shields.io/badge/Node.js-328045?style=flat-square&logo=nodedotjs&logoColor=white)
-![Baileys](https://img.shields.io/badge/Baileys-138557?style=flat-square&logo=whatsapp&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5a29e4?style=flat-square&logo=axios&logoColor=white)<br/>
-![FFmpeg](https://img.shields.io/badge/FFmpeg-12854c?style=flat-square&logo=ffmpeg&logoColor=white)
-![yt-dlp](https://img.shields.io/badge/yt--dlp-24292f?style=flat-square&logo=youtube&logoColor=white)
-![curl](https://img.shields.io/badge/curl-275590?style=flat-square&logo=curl&logoColor=white)
-![JSZip](https://img.shields.io/badge/JSZip-09886a?style=flat-square)<br/>
-<img src="../docs/assets/fix-lab.webp" width="100%" alt="Fix Lab" />
+`Node.js` `Baileys` `Axios` `Jimp`<br/>
+`FFmpeg` `yt-dlp` `curl` `JSZip`
 
 [Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Tools](../tools/README.md)
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](./facebook.js)
-[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](./instagram.js)
-[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white)](./pinterest.js)<br/>
-[![Spotify](https://img.shields.io/badge/Spotify-108746?style=flat-square&logo=spotify&logoColor=white)](./spotify.js)
-[![YouTube](https://img.shields.io/badge/YouTube-E62117?style=flat-square&logo=youtube&logoColor=white)](./youtube.js)
+[Facebook](./facebook.js) · [Instagram](./instagram.js) · [Pinterest](./pinterest.js)<br/>
+[Spotify](./spotify.js) · [YouTube](./youtube.js)
 
 </div>
 

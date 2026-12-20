@@ -2,24 +2,19 @@
 
 <div align="center">
 
-<img src="./docs/assets/mark.svg" alt="Fix Lab" width="120" />
+**◇　🔬　◇**
 
 # Fix Lab
 
 **Browser Tools · GitHub Projects**<br/>
 **WhatsApp Bots · Media Plugins**
 
-[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?style=flat&logo=github&color=2377c9)](https://github.com/fix-git/fix-lab/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/fix-git/fix-lab?logo=github&color=7252bd)](https://github.com/fix-git/fix-lab/commits/main/)<br/>
-[![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](./LICENSE)
-[![Commands](https://img.shields.io/badge/Commands-16_names-2f9d51)](./plugins_social/README.md#commands)
+[`MIT`](./LICENSE)<br/>
+[`2 tools`](./tools/README.md)　[`5 plugins`](./plugins_social/README.md)　[`16 commands & aliases`](./plugins_social/README.md#commands)
 
-[![Tools](https://img.shields.io/badge/Web_Tools-Explorer_%26_Orbit-347cdb?logo=googlechrome&logoColor=white)](./tools/README.md)<br/>
-[![Plugins](https://img.shields.io/badge/Bot_Plugins-5_modules-149e84?logo=whatsapp&logoColor=white)](./plugins_social/README.md)
-[![Issues](https://img.shields.io/badge/GitHub-Report_issue-e05d62?logo=github&logoColor=white)](https://github.com/fix-git/fix-lab/issues/new)
-
-<img src="./docs/assets/stack.svg" width="316" alt="JavaScript, Node.js, HTML5, CSS, GitHub API, Axios, FFmpeg, CodeMirror, Baileys, Markdown" /><br/>
-<img src="./docs/assets/fix-lab.webp" width="100%" alt="Fix Lab · A blue-eyed magician reaching through a night sky framed in silver" />
+`JavaScript` `Node.js` `HTML5` `CSS`<br/>
+`GitHub API` `Axios` `FFmpeg`<br/>
+`CodeMirror` `Baileys` `Markdown`
 
 [**العربية**](#العربية)　·　[**English**](#install-fix-lab)　·　[**Contributing**](#contributing)
 
@@ -32,18 +27,15 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 <table>
 <tr>
 <td width="210" align="center">
-<a href="./tools/README.md"><img src="./docs/assets/explorer.svg" width="42" alt="" /></a>
-<p><strong><a href="./tools/README.md">Web<br/>Tools</a></strong></p>
+<p><strong><a href="./tools/README.md">Web Tools</a></strong></p>
 <sub><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">Explorer</a><br/><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">Orbit</a><br/>ZIP files</sub>
 </td>
 <td width="210" align="center">
-<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="45" alt="" /></a>
-<p><strong><a href="./plugins_social/README.md">Bot<br/>Plugins</a></strong></p>
+<p><strong><a href="./plugins_social/README.md">Bot Plugins</a></strong></p>
 <sub>Search &amp;<br/>download<br/><a href="./plugins_social/README.md#commands">Commands</a></sub>
 </td>
 <td width="210" align="center">
-<a href="https://t.me/bmg_Inc"><img src="./docs/assets/channel.svg" width="40" alt="" /></a>
-<p><strong><a href="https://t.me/bmg_Inc">Project<br/>Channels</a></strong></p>
+<p><strong><a href="https://t.me/bmg_Inc">Channels</a></strong></p>
 <sub>Updates on<br/><a href="https://t.me/bmg_Inc">Telegram</a> &amp;<br/><a href="https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M">WhatsApp</a></sub>
 </td>
 </tr>
@@ -57,19 +49,11 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 
 **Supported platforms**
 
-<a href="./plugins_social/README.md#commands"><img src="./docs/assets/platforms.svg" width="346" alt="Facebook, Instagram, Pinterest, Spotify and YouTube" /></a>
-
 <sub><a href="./plugins_social/facebook.js">Facebook</a> · <a href="./plugins_social/instagram.js">Instagram</a> · <a href="./plugins_social/pinterest.js">Pinterest</a> · <a href="./plugins_social/spotify.js">Spotify</a> · <a href="./plugins_social/youtube.js">YouTube</a></sub>
 
-</div>
+[★ Stars](https://github.com/fix-git/fix-lab/stargazers) · [Star history](https://www.star-history.com/?repos=fix-git%2Ffix-lab&type=date&legend=top-left) · [Latest commits](https://github.com/fix-git/fix-lab/commits/main/) · [Issues](https://github.com/fix-git/fix-lab/issues)
 
-<a href="https://www.star-history.com/?repos=fix-git%2Ffix-lab&amp;type=date&amp;legend=top-left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;legend=top-left" />
-    <img width="100%" alt="GitHub star history for fix-git/fix-lab" src="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;legend=top-left" />
-  </picture>
-</a>
+</div>
 
 <a name="english"></a>
 

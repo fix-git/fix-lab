@@ -2,43 +2,34 @@
 
 <div align="center">
 
-<a href="../README.md"><img src="../docs/assets/mark.svg" width="120" alt="Fix Lab" /></a>
+[**◇　🔬　◇**](../README.md)
 
 # Browser Tools
 
 **Color Explorer · GitHub Manager**<br/>
 **Arabic UI · Runs in your browser**
 
-[![Explorer 1](https://img.shields.io/badge/Explorer-v1-3979d3?logo=googlechrome&logoColor=white)](#explorer)
-[![Orbit 3.5](https://img.shields.io/badge/Orbit-v3.5-7459cd?logo=github)](#orbit)<br/>
-[![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](../LICENSE)
-[![Report issue](https://img.shields.io/badge/GitHub-Report_issue-e05d62?logo=github)](https://github.com/fix-git/fix-lab/issues/new)
+[`Explorer v1`](#explorer)　[`Orbit v3.5`](#orbit)　[`MIT`](../LICENSE)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=161b22)
-![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)<br/>
-![GitHub API](https://img.shields.io/badge/GitHub_API-24292f?style=flat-square&logo=github)
-![CodeMirror](https://img.shields.io/badge/CodeMirror-bd2744?style=flat-square&logo=codemirror)
-![JSZip](https://img.shields.io/badge/JSZip-09886a?style=flat-square)<br/>
-<img src="../docs/assets/fix-lab.webp" width="100%" alt="Fix Lab" />
+`JavaScript` `HTML5` `CSS`<br/>
+`GitHub API` `CodeMirror` `JSZip`
 
 [Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Plugins](../plugins_social/README.md)
 
 <table>
 <tr>
 <td width="50%" align="center">
-<a href="#explorer"><img src="../docs/assets/explorer.svg" width="50" alt="" /><br/><strong>Explorer 1</strong></a><br/>
+<a href="#explorer"><strong>Explorer 1</strong></a><br/>
 <code>index.html</code><br/><br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-13.4_KiB-087eb4" alt="Download Explorer ZIP · 13.4 KiB" /></a>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">↓ ZIP · 13.4 KiB</a>
 </td>
 <td width="50%" align="center">
-<a href="#orbit"><img src="../docs/assets/orbit.svg" width="50" alt="" /><br/><strong>Orbit 3.5</strong></a><br/>
+<a href="#orbit"><strong>Orbit 3.5</strong></a><br/>
 <code>orbit.html</code><br/><br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-239.7_KiB-6549ce" alt="Download Orbit ZIP · 239.7 KiB" /></a>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">↓ ZIP · 239.7 KiB</a>
 </td>
 </tr>
 </table>
-
 
 </div>
 
@@ -60,7 +51,15 @@
 
 <a name="color-example"></a>
 
-![Explorer · #38BDF8 with black and white text, followed by its six shades](../docs/assets/contrast.svg)
+| `#38BDF8` | Contrast · التباين |
+| --- | --- |
+| Black · أسود | **9.80:1** |
+| White · أبيض | **2.14:1** |
+
+**Shades · التدرجات**
+
+`#022A3B` `#05618A` `#0899D9`<br/>
+`#30BAF8` `#75D1FA` `#C4EBFD`
 
 <div dir="rtl">
 
@@ -112,7 +111,7 @@ Both tools ship as ZIP archives with Arabic interfaces. Extract each archive int
 
 1. Enter `#38BDF8`. Under **صيغ CSS** (CSS formats), copy `rgb(56, 189, 248)`. The **صيغ علمية** tab includes CMYK and OKLCH.
 2. Compare black (**9.80:1**) and white (**2.14:1**) under **التباين** (contrast). Black gives stronger contrast on this blue. The ratio uses RGB values without compositing transparency.
-3. Under **التناغم** (harmony), select a swatch to copy it. [See the six shades and text samples](#color-example).
+3. Under **التناغم** (harmony), select a swatch to copy it. [See the six shades and contrast ratios](#color-example).
 
 Try a named color such as `tomato` or adjust the alpha slider. The other tabs show extra values and opacity variants. The calculations run locally.
 
