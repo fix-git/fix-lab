@@ -1,122 +1,132 @@
+<a name="fix-lab"></a>
+
 <div align="center">
 
-# 🔬 fix-lab
+<img src="./docs/assets/fix-lab.webp" width="100%" alt="fix-lab — a little robot running a color experiment in space" />
 
-### Open-source lab · معمل مفتوح المصدر
+**أداتان للمتصفح وخمس إضافات للبوتات**  
+Two browser tools and five bot plugins
 
-![Status](https://img.shields.io/badge/status-active-16a34a?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-0ea5e9?style=for-the-badge)
-![Language](https://img.shields.io/badge/language-JS%20%2F%20HTML%20%2F%20CSS-f7df1e?style=for-the-badge&logo=javascript&logoColor=222)
+[**العربية**](#العربية) &nbsp; · &nbsp; [**English**](#english)
 
-**بوتات · أدوات مطورين · مشاريع ويب**  
-**Bots · Developer tools · Web projects**
+[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?style=flat&logo=github&labelColor=171b32&color=86efcd)](https://github.com/fix-git/fix-lab/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/fix-git/fix-lab?style=flat&logo=github&labelColor=171b32&color=bca5ff)](https://github.com/fix-git/fix-lab/forks)
+[![MIT license](https://img.shields.io/badge/license-MIT-89dfff?labelColor=171b32)](./LICENSE)
 
-Built with AI, reviewed and tested by hand.  
-بُنيت بالذكاء الاصطناعي وروجعت واختُبرت يدويًا.
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip"><img src="./docs/assets/explorer.svg" width="208" alt="Download Explorer 1 (ZIP)" /></a>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip"><img src="./docs/assets/orbit.svg" width="208" alt="Download Orbit 3.5 (ZIP)" /></a>
+<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="208" alt="Browse the five Node.js plugins" /></a>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-171b32?logo=javascript)
+![HTML5](https://img.shields.io/badge/HTML5-171b32?logo=html5)
+![CSS](https://img.shields.io/badge/CSS-171b32?logo=css&logoColor=89dfff)
+![Node.js](https://img.shields.io/badge/Node.js-171b32?logo=nodedotjs&logoColor=86efcd)
 
 </div>
 
----
+<div dir="rtl">
 
-# 🇸🇦 العربية
+## العربية
 
-## نبذة عن المشروع
+### أدوات المتصفح
 
-`fix-lab` معمل مفتوح المصدر يجمع إضافات بوتات وأدوات ويب ومشاريع مساعدة. كل جزء موجود في مجلد مستقل مع توثيق خاص به.
+حمّل الأداة وفكّ الضغط عن المجلد كاملًا، ثم افتح ملف HTML في متصفحك. تعمل الأداتان دون خادم محلي.
 
-## محتويات المستودع
+**[تحميل Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) · مستكشف الألوان**
 
-| المجلد | المحتوى | الوصف |
-|---|---|---|
-| [`plugins_social/`](./plugins_social/) | 5 إضافات | إضافات التواصل الاجتماعي والوسائط (Facebook، Instagram، Pinterest، Spotify، YouTube). |
-| [`tools/`](./tools/) | أداتان | أدوات ويب مستقلة: **Explorer** (مستكشف صيغ الألوان) و**Orbit** (رفع وإدارة مشاريع GitHub). |
+افتح `index.html` وأدخل `#36E4BC`. ستجد القيمة `rgb(54, 228, 188)` في تبويب صيغ CSS. افتح **التباين** لمقارنة وضوح النص الأبيض والأسود على هذا اللون، أو **التناغم** لاختيار ألوان تتماشى معه.
 
-## تفاصيل سريعة
+**[تحميل Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) · إدارة مستودعات GitHub**
 
-### plugins_social
-إضافات JavaScript للبوت، كل إضافة في ملف مستقل:
-- `facebook.js` — تنزيل فيديوهات فيسبوك
-- `instagram.js` — استخراج وسائط إنستغرام
-- `pinterest.js` — بحث وتنزيل محتوى Pinterest
-- `spotify.js` — بحث موسيقى ونتائج وسائط
-- `youtube.js` — فحص الجودات وتنزيل فيديوهات يوتيوب
+افتح `orbit.html` وانتقل إلى **الإعداد**. أدخل رمز وصول شخصيًا من GitHub واضغط **تحقق**، ثم اختر المستودع. يمكنك رفع مجلد، وتعديل الملفات، ومتابعة طلبات السحب والبلاغات والإصدارات.
 
-→ التفاصيل الكاملة في [`plugins_social/README.md`](./plugins_social/README.md)
+> [!IMPORTANT]
+> يحتاج Orbit إلى اتصال بالإنترنت. احتفظ برمز الوصول لنفسك واحذفه من أي لقطة شاشة قبل مشاركتها.
 
-### tools
-أدوات ويب تعمل مباشرة في المتصفح:
+[دليل الأداتين](./tools/README.md)
 
-| الأداة | الإصدار | الوظيفة |
-|---|---|---|
-| **Explorer** | 1 | مستكشف صيغ الألوان (HEX، RGB، HSL، CMYK...) مع تباين وتناغم |
-| **Orbit** | 3.5 | رفع وإدارة مشاريع GitHub (ملفات، PRs، Issues، Releases) |
+### إضافات البوت
 
-→ التفاصيل الكاملة في [`tools/README.md`](./tools/README.md)
+اختر الإضافة التي تحتاجها واربطها ببوت متوافق مع Node.js. يفتح اسم كل منصة ملف الإضافة، ويعرض الجدول أمرًا واحدًا لكل منها.
 
-## الترخيص
+| الإضافة | الأمر ووظيفته |
+| --- | --- |
+| [Facebook](./plugins_social/facebook.js) | `fbdl` لتنزيل فيديو من رابط |
+| [Instagram](./plugins_social/instagram.js) | `انستا` لاستخراج الوسائط من رابط |
+| [Pinterest](./plugins_social/pinterest.js) | `بنترست` للبحث بالكلمات أو فتح رابط منشور |
+| [Spotify](./plugins_social/spotify.js) | `سبوتي` للبحث عن أغنية |
+| [YouTube](./plugins_social/youtube.js) | `yt` لعرض الجودات واختيار إحداها للتنزيل |
 
-المشروع مرخّص تحت **MIT License**.  
-انظر ملف [`LICENSE`](./LICENSE) للتفاصيل.
+<details>
+<summary><strong>ما الذي يحتاجه البوت لتشغيل الإضافات؟</strong></summary>
 
-## ملاحظات عامة
+تحتاج هذه الإضافات إلى بوت مضيف لا يتضمّنه المستودع. راجع طريقة تسجيل الأوامر في بوتك ووفّر الملفات التي تستوردها الإضافة أو عدّل مساراتها.
 
-- بعض إضافات `plugins_social` تعتمد على أدوات خارجية مثل `yt-dlp` و`ffmpeg`.
-- أدوات مجلد `tools` تعمل في المتصفح بدون سيرفر.
-- Orbit تحتاج GitHub Personal Access Token بصلاحية `repo`.
+- تعتمد إضافتا فيسبوك وإنستغرام على `../core/theme.js`.
+- تعتمد إضافتا سبوتيفاي ويوتيوب على `../services/interactive.js`.
+- تستخدم إضافة بنترست حزمتَي `axios` و`@whiskeysockets/baileys`، وتستخدم إضافة سبوتيفاي `axios` و`jimp`.
+- قد تحتاج إلى `yt-dlp` أو `ffmpeg` أو `curl` في مسار تشغيل البوت حسب الإضافة.
 
----
+</details>
 
-# 🇬🇧 English
+[دليل الإضافات والأوامر](./plugins_social/README.md) · [الإبلاغ عن مشكلة](https://github.com/fix-git/fix-lab/issues/new)
 
-## About
+</div>
 
-`fix-lab` is an open-source lab that collects bot plugins, developer tools, and web utilities. Each part lives in its own folder with dedicated documentation.
+## English
 
-## Repository contents
+### Browser tools
 
-| Folder | Contents | Description |
-|---|---|---|
-| [`plugins_social/`](./plugins_social/) | 5 plugins | Social media and media plugins (Facebook, Instagram, Pinterest, Spotify, YouTube). |
-| [`tools/`](./tools/) | 2 tools | Standalone web tools: **Explorer** (color format explorer) and **Orbit** (GitHub project upload & management). |
+Download a ZIP, extract the entire folder and open the HTML file in your browser. Both tools have Arabic interfaces and run without a local server.
 
-## Quick overview
+**[Download Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) · Color explorer**
 
-### plugins_social
-JavaScript bot plugins, one file per integration:
-- `facebook.js` — Download Facebook videos
-- `instagram.js` — Extract Instagram media
-- `pinterest.js` — Search and download Pinterest content
-- `spotify.js` — Music search and media results
-- `youtube.js` — Inspect qualities and download YouTube videos
+Open `index.html` and enter `#36E4BC`. The CSS tab shows `rgb(54, 228, 188)`. Use **التباين** (contrast) to compare black and white text against the color, or **التناغم** (harmony) to find matching colors.
 
-→ Full details in [`plugins_social/README.md`](./plugins_social/README.md)
+**[Download Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) · GitHub project manager**
 
-### tools
-Browser-based web tools (no server required):
+Open `orbit.html`. In **الإعداد** (setup), enter a GitHub personal access token and click **تحقق** (verify), then select a repository. You can upload a folder, edit files and manage pull requests, issues and releases.
 
-| Tool | Version | Purpose |
-|---|---|---|
-| **Explorer** | 1 | Color format explorer (HEX, RGB, HSL, CMYK…) with contrast and harmony |
-| **Orbit** | 3.5 | GitHub project upload and management (files, PRs, Issues, Releases) |
+> [!IMPORTANT]
+> Orbit needs an internet connection. Keep your token private and remove it from screenshots before sharing them.
 
-→ Full details in [`tools/README.md`](./tools/README.md)
+[Read the tools guide](./tools/README.md)
 
-## License
+### Bot plugins
 
-This project is licensed under the **MIT License**.  
-See the [`LICENSE`](./LICENSE) file for details.
+Pick a plugin to integrate into a compatible Node.js bot. Each platform links to its source file. The table shows one supported command per plugin.
 
-## Notes
+| Plugin | Command and action |
+| --- | --- |
+| [Facebook](./plugins_social/facebook.js) | `fbdl` downloads a linked video |
+| [Instagram](./plugins_social/instagram.js) | `انستا` extracts media from a link |
+| [Pinterest](./plugins_social/pinterest.js) | `pinterest` searches by keyword or opens a Pin |
+| [Spotify](./plugins_social/spotify.js) | `spotify` searches for a track |
+| [YouTube](./plugins_social/youtube.js) | `yt` lists video qualities for download |
 
-- Some `plugins_social` plugins depend on external tools such as `yt-dlp` and `ffmpeg`.
-- Tools in the `tools` folder run directly in the browser.
-- Orbit requires a GitHub Personal Access Token with the `repo` scope.
+<details>
+<summary><strong>What does my bot need?</strong></summary>
+
+The host bot is not included. Check how your bot registers commands and supply the missing modules or adapt the imports.
+
+- Facebook and Instagram import `../core/theme.js`.
+- Spotify and YouTube import `../services/interactive.js`.
+- Pinterest uses `axios` and `@whiskeysockets/baileys`. Spotify uses `axios` and `jimp`.
+- Depending on the plugin, make `yt-dlp`, `ffmpeg` or `curl` available on the bot’s `PATH`.
+
+</details>
+
+[Plugin guide and commands](./plugins_social/README.md) · [Report an issue](https://github.com/fix-git/fix-lab/issues/new)
 
 ---
 
 <div align="center">
 
-**Maintained as an open-source lab.**  
-**يُدار كمعمل مفتوح المصدر.**
+**[FIX](https://github.com/fix-git) · [MIT License](./LICENSE)**
+
+طُوّرت المشاريع بمساعدة الذكاء الاصطناعي، وروجعت واختُبرت يدويًا.  
+Built with AI, reviewed and tested by hand.
+
+[العودة للأعلى ↑](#fix-lab) · [Back to top ↑](#fix-lab)
 
 </div>
