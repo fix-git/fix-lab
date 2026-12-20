@@ -1,170 +1,153 @@
+<a name="top"></a>
+
 <div align="center">
 
-# 🛠️ Tools
+<a href="../README.md"><img src="../docs/assets/microscope.webp" width="148" alt="Fix Lab microscope" /></a>
 
-### `tools` — Web Utilities & Project Tools
+# Browser Tools
 
-![Folder Status](https://img.shields.io/badge/tools-2%20tools-16a34a?style=for-the-badge&logo=javascript&logoColor=white)
-![Runtime](https://img.shields.io/badge/Runtime-Browser-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Language](https://img.shields.io/badge/Language-HTML%2FCSS%2FJS-f7df1e?style=for-the-badge&logo=javascript&logoColor=222)
+**Color Explorer · GitHub Manager**<br/>
+**Arabic UI · Runs in your browser**
 
-**مركز الأدوات المساعدة والمشاريع** · **Web utilities and project tools collection**
+[![Explorer v1](https://img.shields.io/badge/Explorer-v1-087eb4)](#explorer)
+[![Orbit v3.5](https://img.shields.io/badge/Orbit-v3.5-6549ce)](#orbit)
+[![License MIT](https://img.shields.io/badge/License-MIT-079d73)](../LICENSE)
+
+![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161b22)<br/>
+![GitHub API](https://img.shields.io/badge/GitHub_API-242931?style=flat-square&logo=github&logoColor=white)
+![CodeMirror](https://img.shields.io/badge/CodeMirror-C13B55?style=flat-square&logo=codemirror&logoColor=white)
+![JSZip](https://img.shields.io/badge/JSZip-7751bc?style=flat-square)
+
+[Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Plugins](../plugins_social/README.md)
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="#explorer"><strong>Explorer 1</strong></a><br/>
+<code>index.html</code><br/><br/>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-13.4_KiB-087eb4" alt="Download Explorer ZIP · 13.4 KiB" /></a>
+</td>
+<td width="50%" align="center">
+<a href="#orbit"><strong>Orbit 3.5</strong></a><br/>
+<code>orbit.html</code><br/><br/>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-239.7_KiB-6549ce" alt="Download Orbit ZIP · 239.7 KiB" /></a>
+</td>
+</tr>
+</table>
 
 </div>
 
----
+<div dir="rtl">
 
-# 🇸🇦 العربية
+## العربية
 
-## نبذة عن المجلد
+تأتي كل أداة في ملف ZIP بواجهة عربية. فكّ الضغط في مجلد مستقل وافتح ملف HTML في متصفح حديث. أبقِ ملفات التنسيق والبرامج النصية في مواقعها. لا تحتاج إلى تثبيت حزم أو تشغيل خادم محلي.
 
-يحتوي مجلد `tools` على أدوات ويب مستقلة مبنية بـ HTML و CSS و JavaScript. يضم المجلد حالياً **أداتين**، كل أداة في مجلدها الخاص مع إصدار محدد.
+<a name="explorer"></a>
 
-## محتويات المجلد
+### مستكشف الألوان · Explorer
 
-| المجلد | الإصدار | الوظيفة |
-|---|---|---|
-| `explorer/` | 1 | مستكشف صيغ الألوان — تحويل وعرض الألوان بصيغ متعددة مع تحليل التباين والتناغم. |
-| `orbit/` | 3.5 | أداة رفع وإدارة مشاريع GitHub — رفع ملفات، تحكم عن بُعد، طلبات سحب، بلاغات، وإصدارات. |
+1. حمّل [explorer.1.zip](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) وافتح `index.html` بعد فكّ الضغط.
+2. اكتب `#38BDF8` في حقل اللون. من **صيغ CSS** انسخ `rgb(56, 189, 248)`. ستجد صيغًا مثل CMYK وOKLCH في **صيغ علمية**.
+3. افتح **التباين**. مع هذا الأزرق يحقّق الأسود نسبة **9.80:1** مقابل **2.14:1** للأبيض، فاختر الأسود للنص. من **التناغم** اضغط على أي درجة لنسخها.
 
-## تفاصيل الأدوات
+</div>
 
-### 1. Explorer — `explorer/` (إصدار 1)
-- أداة ويب لاستكشاف وتحويل صيغ الألوان.
-- تدعم إدخال الألوان بصيغ: HEX · RGB(A) · HSL(A) · HSV(A) · HWB · CMYK · أسماء ألوان CSS.
-- تعرض نتائج منظمة في تبويبات: صيغ CSS، صيغ علمية، قيم إضافية، درجات الشفافية، التباين، والتناغم اللوني.
-- تتضمن منتقي ألوان أصلي وشريط تحكم في الشفافية وأمثلة سريعة.
-- واجهة عربية بالكامل مع اتجاه RTL.
+<a name="color-example"></a>
 
-**الملفات الرئيسية:** `index.html`، `script.js`، `style.css`.
+| `#38BDF8` | Contrast · التباين |
+| --- | --- |
+| Black · أسود | **9.80:1** |
+| White · أبيض | **2.14:1** |
 
-### 2. Orbit — `orbit/` (إصدار 3.5)
-- أداة ويب لرفع المشاريع وإدارتها على GitHub بدون سيرفر وسيط.
-- تعتمد على GitHub Personal Access Token (صلاحية `repo`) وتعمل بالكامل من المتصفح.
-- تدعم رفع الملفات والمجلدات (بما في ذلك وضع ZIP)، وتصفح المستودع وتحرير الملفات ونسخها ونقلها وحذفها.
-- تتضمن إدارة طلبات السحب (Pull Requests) والبلاغات (Issues) والإصدارات (Releases).
-- تحتوي على سجل أحداث مباشر وإعدادات لحفظ المفتاح مؤقتاً في المتصفح.
-- مبنية بشكل معياري عبر عدة ملفات JavaScript (core، api، upload، remote، editor، repos، community).
+**Shades · التدرجات**
 
-**الملفات الرئيسية:** `orbit.html`، مجلد `js/`، مجلد `css/`، وملفات الشعار.
+`#022A3B` `#05618A` `#0899D9`<br/>
+`#30BAF8` `#75D1FA` `#C4EBFD`
 
-## متطلبات التشغيل والملاحظات
+<div dir="rtl">
 
-- تشغيل الأدوات يتم مباشرة في المتصفح (فتح ملف HTML).
-- لا تحتاج إلى خادم أو تثبيت Node.js لتشغيلها.
-- Orbit تتطلب اتصالاً بالإنترنت وصلاحية الوصول إلى GitHub API عبر توكن شخصي.
-- المفتاح في Orbit يُحفظ اختيارياً في تخزين المتصفح فقط (لمدة 30 يوماً عند التفعيل).
-- يُفضّل استخدام Fine-grained Token مقيّد بمستودع واحد عند حفظ المفتاح.
-- Explorer تعمل بالكامل دون اتصال بعد تحميل الصفحة.
+جرّب أيضًا `tomato` أو `rgba(41, 41, 41, 0.5)`. يغيّر شريط الشفافية قيمة ألفا، بينما يحسب تبويب التباين النسب من قيم RGB دون دمج الشفافية مع الخلفية.
 
-## بنية المجلد
+<a name="orbit"></a>
 
-```text
-tools/
-├── explorer/                 # إصدار 1
-│   ├── index.html
-│   ├── script.js
-│   └── style.css
-├── orbit/                    # إصدار 3.5
-│   ├── orbit.html
-│   ├── logo.svg
-│   ├── logo-icon.svg
-│   ├── footer.jpg
-│   ├── orbit.css
-│   ├── orbit-icons.css
-│   ├── css/
-│   │   ├── orbit.css
-│   │   └── orbit-icons.css
-│   └── js/
-│       ├── api.js
-│       ├── community.js
-│       ├── core.js
-│       ├── editor.js
-│       ├── remote.js
-│       ├── repos.js
-│       └── upload.js
-└── README.md
-```
+### إدارة المشاريع · Orbit
 
----
+1. حمّل [orbit.3.5.zip](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) وفكّ الضغط عنه، ثم افتح `orbit.html` وأنت متصل بالإنترنت.
+2. في **الإعداد** أدخل [رمز وصول شخصيًا من GitHub](https://github.com/settings/tokens) واضغط **تحقق**. اختر المستودع من القائمة.
+3. في **الرفع** اختر المستودع أولًا، ثم غيّر الفرع من **التحكم** إذا لزم الأمر. اختيار مستودع من شاشة الرفع يعيد ضبط الفرع إلى الفرع الافتراضي لذلك المستودع.
+4. اختر المجلد الهدف والملفات، ثم راجع اسم الفرع والمسار المعروضين قبل الضغط على **ابدأ الرفع**.
 
-# 🇬🇧 English
+| الوضع | ما يصل إلى المستودع |
+| --- | --- |
+| رفع فردي | ملفات منفصلة يمكنك تصفّحها وتعديلها على GitHub. |
+| رفع كـ ZIP | أرشيف واحد بالاسم الذي تختاره، مثل ملفّي الأداتين هنا. |
 
-## About
+من **التحكم** يمكنك تصفّح الملفات وتعديلها وإنشاء الفروع. استخدم **الطلبات** لفتح طلب سحب، و**البلاغات** لتسجيل مشكلة، و**الإصدارات** لنشر إصدار.
 
-The `tools` directory contains standalone web utilities built with HTML, CSS, and JavaScript. It currently includes **two tools**, each in its own folder with a specific version.
+</div>
 
-## Directory contents
+> [!IMPORTANT]
+> ترك خيار **تذكّر المفتاح لمدة 30 يومًا** دون تفعيل يمنع الحفظ الدائم للرمز. عند تفعيله يحفظ Orbit الرمز في `localStorage` بترميز Base64 مع تاريخ انتهاء. لا تفعّله على جهاز مشترك.
 
-| Folder | Version | Purpose |
-|---|---|---|
-| `explorer/` | 1 | Color format explorer — converts and displays colors in multiple formats with contrast and harmony analysis. |
-| `orbit/` | 3.5 | GitHub project upload and management tool — file upload, remote control, pull requests, issues, and releases. |
+<div dir="rtl">
 
-## Tool details
+<details>
+<summary><strong>لماذا غابت بعض الملفات أو تعطّل المحرر؟</strong></summary>
 
-### 1. Explorer — `explorer/` (Version 1)
-- Web tool for exploring and converting color formats.
-- Supports input in: HEX · RGB(A) · HSL(A) · HSV(A) · HWB · CMYK · CSS named colors.
-- Organizes results into tabs: CSS formats, scientific formats, extra values, alpha variants, contrast, and color harmony.
-- Includes a native color picker, alpha slider, and quick example chips.
-- Fully Arabic RTL interface.
+- عند اختيار مجلد، يتجاوز Orbit مجلدات مثل `.git` و`node_modules` و`dist` و`build`. راجع القائمة قبل الرفع.
+- إن غاب التنسيق، فكّ الأرشيف كاملًا وتأكد من وجود مجلدي `css/` و`js/` بجوار `orbit.html`.
+- يتصل Orbit بواجهة GitHub، ويحمّل محرر CodeMirror من `esm.sh` ومكتبة JSZip من `cdn.jsdelivr.net` عند استخدام ضغط الملفات. قد تعمل إحدى الميزات بينما يتعذر تحميل الأخرى.
 
-**Main files:** `index.html`, `script.js`, `style.css`.
+</details>
 
-### 2. Orbit — `orbit/` (Version 3.5)
-- Web tool for uploading and managing projects on GitHub without an intermediate server.
-- Uses a GitHub Personal Access Token (`repo` scope) and runs entirely in the browser.
-- Supports uploading files and folders (including ZIP mode), browsing the repository, editing, copying, moving, and deleting files.
-- Includes management of Pull Requests, Issues, and Releases.
-- Features a live event log and optional token persistence in browser storage.
-- Modular architecture across multiple JavaScript files (core, api, upload, remote, editor, repos, community).
+</div>
 
-**Main files:** `orbit.html`, `js/` directory, `css/` directory, and logo assets.
+## English
 
-## Runtime requirements and notes
+Both tools ship as ZIP archives with Arabic interfaces. Extract each archive into its own folder and keep the included files together. Open the HTML entry point directly in a modern browser.
 
-- Tools run directly in the browser by opening the HTML file.
-- No server or Node.js installation is required to run them.
-- Orbit requires an internet connection and a valid GitHub Personal Access Token.
-- The token in Orbit is stored optionally in browser storage only (30-day TTL when enabled).
-- Prefer a Fine-grained Token restricted to a single repository when remembering the token.
-- Explorer works fully offline after the page is loaded.
+<a name="explorer-en"></a>
 
-## Directory structure
+### Explorer · Color formats
 
-```text
-tools/
-├── explorer/                 # Version 1
-│   ├── index.html
-│   ├── script.js
-│   └── style.css
-├── orbit/                    # Version 3.5
-│   ├── orbit.html
-│   ├── logo.svg
-│   ├── logo-icon.svg
-│   ├── footer.jpg
-│   ├── orbit.css
-│   ├── orbit-icons.css
-│   ├── css/
-│   │   ├── orbit.css
-│   │   └── orbit-icons.css
-│   └── js/
-│       ├── api.js
-│       ├── community.js
-│       ├── core.js
-│       ├── editor.js
-│       ├── remote.js
-│       ├── repos.js
-│       └── upload.js
-└── README.md
-```
+[Download Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) and open `index.html`.
+
+1. Enter `#38BDF8`. Under **صيغ CSS** (CSS formats), copy `rgb(56, 189, 248)`. The **صيغ علمية** tab includes CMYK and OKLCH.
+2. Compare black (**9.80:1**) and white (**2.14:1**) under **التباين** (contrast). Black gives stronger contrast on this blue. The ratio uses RGB values without compositing transparency.
+3. Under **التناغم** (harmony), select a swatch to copy it. [See the six shades and contrast ratios](#color-example).
+
+Try a named color such as `tomato` or adjust the alpha slider. The other tabs show extra values and opacity variants. The calculations run locally.
+
+<a name="orbit-en"></a>
+
+### Orbit · GitHub projects
+
+[Download Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) and open `orbit.html` with internet access.
+
+1. In **الإعداد** (setup), enter a [GitHub personal access token](https://github.com/settings/tokens), click **تحقق** (verify) and select a repository.
+2. In **الرفع** (upload), choose the repository first. This resets the branch to its default. Switch branches in **التحكم** (control) if needed.
+3. Pick a destination and select files or a folder. Use **رفع فردي** for browsable files or **رفع كـ ZIP** to package the selection into a single archive.
+4. Check the displayed branch and path before clicking **ابدأ الرفع** (start upload). Use the other tabs to edit files, open pull requests, manage issues and create releases.
+
+> [!IMPORTANT]
+> Leave the 30-day remember option off on shared devices. When enabled, Orbit stores a Base64-encoded token and an expiry time in `localStorage`.
+
+<details>
+<summary><strong>Missing files or editor features?</strong></summary>
+
+- Folder selection skips directories including `.git`, `node_modules`, `dist` and `build`.
+- Keep `css/` and `js/` next to `orbit.html` when extracting the archive.
+- Orbit connects to the GitHub API. The CodeMirror editor loads from `esm.sh` and ZIP mode loads JSZip from `cdn.jsdelivr.net`.
+
+</details>
 
 ---
 
 <div align="center">
 
-**Maintained as part of the project's tools collection.**  
-**مجموعة الأدوات المساعدة الخاصة بالمشروع.**
+[Fix Lab](../README.md) · [Bot plugins](../plugins_social/README.md) · [Report an issue](https://github.com/fix-git/fix-lab/issues/new) · [↑ Top](#top)
 
 </div>
