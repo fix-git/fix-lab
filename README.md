@@ -9,7 +9,7 @@
 **Browser Tools · GitHub Projects**<br/>
 **WhatsApp Bots · Media Plugins**
 
-[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?logo=github&color=2377c9)](https://github.com/fix-git/fix-lab/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?style=flat&logo=github&color=2377c9)](https://github.com/fix-git/fix-lab/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/fix-git/fix-lab?logo=github&color=7252bd)](https://github.com/fix-git/fix-lab/commits/main/)<br/>
 [![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](./LICENSE)
 [![Commands](https://img.shields.io/badge/Commands-16_names-2f9d51)](./plugins_social/README.md#commands)
@@ -31,17 +31,17 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 
 <table>
 <tr>
-<td width="33%" align="center">
+<td width="210" align="center">
 <a href="./tools/README.md"><img src="./docs/assets/explorer.svg" width="42" alt="" /></a>
 <p><strong><a href="./tools/README.md">Web<br/>Tools</a></strong></p>
 <sub><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">Explorer</a><br/><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">Orbit</a><br/>ZIP files</sub>
 </td>
-<td width="33%" align="center">
+<td width="210" align="center">
 <a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="45" alt="" /></a>
 <p><strong><a href="./plugins_social/README.md">Bot<br/>Plugins</a></strong></p>
 <sub>Search &amp;<br/>download<br/><a href="./plugins_social/README.md#commands">Commands</a></sub>
 </td>
-<td width="33%" align="center">
+<td width="210" align="center">
 <a href="https://t.me/bmg_Inc"><img src="./docs/assets/channel.svg" width="40" alt="" /></a>
 <p><strong><a href="https://t.me/bmg_Inc">Project<br/>Channels</a></strong></p>
 <sub>Updates on<br/><a href="https://t.me/bmg_Inc">Telegram</a> &amp;<br/><a href="https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M">WhatsApp</a></sub>
@@ -51,7 +51,7 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 
 </div>
 
-**Open source under [MIT](./LICENSE).** Explorer runs locally. Orbit connects to GitHub, and the plugins use a WhatsApp bot supplied by the developer.
+**Open source under [MIT](./LICENSE).** Explorer runs locally. Orbit connects to GitHub. To use the plugins, connect them to your own WhatsApp bot.
 
 <div align="center">
 
@@ -102,8 +102,12 @@ Facebook, Instagram and Pinterest export handlers. Spotify and YouTube export ob
 
 ## العربية
 
+</div>
+
 > [!IMPORTANT]
 > يمكنك تشغيل كل أداة على حدة من المتصفح. أما الإضافات فتحتاج إلى بوت واتساب يدعم Node.js، وتحتاج بعض الإضافات إلى ملفات من مشروع البوت نفسه.
+
+<div dir="rtl">
 
 ### تشغيل الأدوات
 
