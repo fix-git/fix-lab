@@ -2,88 +2,123 @@
 
 <div align="center">
 
-<img src="./docs/assets/mark.svg" width="98" alt="Fix Lab" />
+<img src="./docs/assets/mark.svg" alt="Fix Lab" width="120" />
 
-# fix-lab
+# Fix Lab
 
-**أدوات للمتصفح وإضافات لبوتات واتساب**  
-**Browser tools · WhatsApp bot plugins**
+**Browser Tools · GitHub Projects**<br/>
+**WhatsApp Bots · Media Plugins**
 
-[**العربية**](#العربية)　|　[**English**](#english)
+[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?logo=github&color=2377c9)](https://github.com/fix-git/fix-lab/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/fix-git/fix-lab?logo=github&color=7252bd)](https://github.com/fix-git/fix-lab/commits/main/)<br/>
+[![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](./LICENSE)
+[![Commands](https://img.shields.io/badge/Commands-16_names-2f9d51)](./plugins_social/README.md#commands)
 
-[![Stars](https://img.shields.io/github/stars/fix-git/fix-lab?logo=github&color=2383e2)](https://github.com/fix-git/fix-lab/stargazers)
-[![Forks](https://img.shields.io/github/forks/fix-git/fix-lab?color=7655ce)](https://github.com/fix-git/fix-lab/forks)
-[![License MIT](https://img.shields.io/badge/license-MIT-079d73)](./LICENSE)  
-[![Last commit](https://img.shields.io/github/last-commit/fix-git/fix-lab?logo=git&logoColor=white&color=087ec1)](https://github.com/fix-git/fix-lab/commits/main/)
-[![Issues](https://img.shields.io/github/issues/fix-git/fix-lab?color=5064d9)](https://github.com/fix-git/fix-lab/issues)
+[![Tools](https://img.shields.io/badge/Web_Tools-Explorer_%26_Orbit-347cdb?logo=googlechrome&logoColor=white)](./tools/README.md)<br/>
+[![Plugins](https://img.shields.io/badge/Bot_Plugins-5_modules-149e84?logo=whatsapp&logoColor=white)](./plugins_social/README.md)
+[![Issues](https://img.shields.io/badge/GitHub-Report_issue-e05d62?logo=github&logoColor=white)](https://github.com/fix-git/fix-lab/issues/new)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161b22)
-![Node.js](https://img.shields.io/badge/Node.js-328045?style=flat-square&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+<img src="./docs/assets/stack.svg" width="316" alt="JavaScript, Node.js, HTML5, CSS, GitHub API, Axios, FFmpeg, CodeMirror, Baileys, Markdown" /><br/>
+<img src="./docs/assets/fix-lab.webp" width="100%" alt="Fix Lab · A blue-eyed magician reaching through a night sky framed in silver" />
 
-<img src="./docs/assets/fix-lab.webp" width="100%" alt="Fix Lab · ثعلب أبيض بسماعات أمام لوحة مفاتيح تحت سماء مرصعة بالنجوم" />
+[**العربية**](#العربية)　·　[**English**](#install-fix-lab)　·　[**Contributing**](#contributing)
+
+</div>
+
+Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a tool to run locally, or choose a plugin to add to your bot.
+
+<div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%">
-<a href="./tools/README.md#explorer"><img src="./docs/assets/explorer.svg" width="46" alt="" /><br/><strong>Explorer</strong></a><br/>
-الألوان<br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">↓ ZIP · v1</a>
+<td width="33%" align="center">
+<a href="./tools/README.md"><img src="./docs/assets/explorer.svg" width="42" alt="" /></a>
+<p><strong><a href="./tools/README.md">Web<br/>Tools</a></strong></p>
+<sub><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">Explorer</a><br/><a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">Orbit</a><br/>ZIP files</sub>
 </td>
-<td align="center" width="33%">
-<a href="./tools/README.md#orbit"><img src="./docs/assets/orbit.svg" width="46" alt="" /><br/><strong>Orbit</strong></a><br/>
-مستودعات<br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">↓ ZIP · v3.5</a>
+<td width="33%" align="center">
+<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="45" alt="" /></a>
+<p><strong><a href="./plugins_social/README.md">Bot<br/>Plugins</a></strong></p>
+<sub>Search &amp;<br/>download<br/><a href="./plugins_social/README.md#commands">Commands</a></sub>
 </td>
-<td align="center" width="33%">
-<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="46" alt="" /><br/><strong>Plugins</strong></a><br/>
-إضافات<br/>
-<a href="./plugins_social/README.md#commands">5 plugins</a>
+<td width="33%" align="center">
+<a href="https://t.me/bmg_Inc"><img src="./docs/assets/channel.svg" width="40" alt="" /></a>
+<p><strong><a href="https://t.me/bmg_Inc">Project<br/>Channels</a></strong></p>
+<sub>Updates on<br/><a href="https://t.me/bmg_Inc">Telegram</a> &amp;<br/><a href="https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M">WhatsApp</a></sub>
 </td>
 </tr>
 </table>
 
 </div>
 
+**Open source under [MIT](./LICENSE).** Explorer runs locally. Orbit connects to GitHub, and the plugins use a WhatsApp bot supplied by the developer.
+
+<div align="center">
+
+**Supported platforms**
+
+<a href="./plugins_social/README.md#commands"><img src="./docs/assets/platforms.svg" width="346" alt="Facebook, Instagram, Pinterest, Spotify and YouTube" /></a>
+
+<sub><a href="./plugins_social/facebook.js">Facebook</a> · <a href="./plugins_social/instagram.js">Instagram</a> · <a href="./plugins_social/pinterest.js">Pinterest</a> · <a href="./plugins_social/spotify.js">Spotify</a> · <a href="./plugins_social/youtube.js">YouTube</a></sub>
+
+</div>
+
+<a href="https://www.star-history.com/?repos=fix-git%2Ffix-lab&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;legend=top-left" />
+    <img width="100%" alt="GitHub star history for fix-git/fix-lab" src="https://api.star-history.com/chart?repos=fix-git/fix-lab&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
+<a name="english"></a>
+
+## Install Fix Lab
+
+> [!IMPORTANT]
+> Choose the tool or plugin you need. Explorer and Orbit open directly in a browser. The plugins need a compatible Node.js bot and its supporting modules. This repository does not include the bot itself.
+
+### Recommended for browser tools
+
+Download one ZIP and extract the entire folder. Open the entry file in a modern browser. Both interfaces are in Arabic.
+
+| Download | Open | First step |
+| --- | --- | --- |
+| [Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) | `index.html` | Compare [text contrast](./tools/README.md#color-example) on `#38BDF8`. |
+| [Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) | `orbit.html` | Follow the [GitHub setup](./tools/README.md#orbit-en) and verify the target branch. |
+
+### Add a plugin to your bot
+
+Clone the repository to inspect the source files.
+
+```bash
+git clone https://github.com/fix-git/fix-lab.git
+cd fix-lab/plugins_social
+```
+
+Facebook, Instagram and Pinterest export handlers. Spotify and YouTube export objects with `execute(ctx)`. Follow the [host integration guide](./plugins_social/README.md#integration-en) for your chosen file, then send a command without arguments to display its usage.
+
 <div dir="rtl">
 
 ## العربية
 
-يجمع **fix-lab** أداتين تعملان من المتصفح وخمس إضافات يمكنك دمجها في بوت واتساب. اختر ما تريد تجربته من الجدول أعلاه.
-
-### جرّب أداة في المتصفح
-
-نزّل ملف ZIP وفكّ الضغط عنه بالكامل. لا تحتاج إلى تثبيت Node.js لتشغيل الأداتين.
-
-- **للألوان** · افتح `index.html` في [Explorer](./tools/README.md#explorer) وأدخل `#38BDF8`. جرّب تبويب **التباين** لتعرف أيهما أوضح على هذا اللون، النص الأبيض أم الأسود.
-- **لمشاريع GitHub** · افتح `orbit.html` في [Orbit](./tools/README.md#orbit)، ثم اربط حسابك برمز وصول شخصي. راجع الفرع والوجهة قبل رفع الملفات.
-
-### أضف أمرًا إلى البوت
-
-تدعم الإضافات [فيسبوك](./plugins_social/facebook.js) و[إنستغرام](./plugins_social/instagram.js) و[بنترست](./plugins_social/pinterest.js) و[سبوتيفاي](./plugins_social/spotify.js) و[يوتيوب](./plugins_social/youtube.js).
-
 > [!IMPORTANT]
-> تحتاج الإضافات إلى بوت مضيف. ثلاث منها تصدّر دالة، واثنتان تصدّران كائنًا فيه `execute(ctx)`. راجع [متطلبات الدمج](./plugins_social/README.md#integration) قبل نسخ الملفات.
+> يمكنك تشغيل كل أداة على حدة من المتصفح. أما الإضافات فتحتاج إلى بوت واتساب يدعم Node.js، وتحتاج بعض الإضافات إلى ملفات من مشروع البوت نفسه.
 
-[دليل الأدوات](./tools/README.md#العربية) · [جدول الأوامر](./plugins_social/README.md#commands) · [الإبلاغ عن مشكلة](https://github.com/fix-git/fix-lab/issues/new)
+### تشغيل الأدوات
+
+فكّ الضغط عن الأرشيف كاملًا، ثم افتح ملف التشغيل داخل المجلد.
+
+- **[تحميل Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip)** · افتح `index.html`، وأدخل `#38BDF8`. سيعرض تبويب **التباين** الفرق بين النص الأبيض والأسود على هذا اللون. [شاهد النتيجة](./tools/README.md#color-example).
+- **[تحميل Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip)** · افتح `orbit.html` واتبع [خطوات ربط GitHub](./tools/README.md#orbit). راجع الفرع والمجلد قبل رفع ملفاتك.
+
+### ربط الإضافات بالبوت
+
+اختر الإضافة من [جدول الأوامر](./plugins_social/README.md#commands). تصدّر إضافات فيسبوك وإنستغرام وبنترست دالة، بينما تصدّر إضافتا سبوتيفاي ويوتيوب كائنًا فيه `execute(ctx)`. اتبع [خطوات الدمج](./plugins_social/README.md#integration) ثم جرّب إرسال الأمر دون رابط أو كلمات بحث لتظهر رسالة الاستخدام.
 
 </div>
 
-## English
-
-**fix-lab** brings together two browser tools and five WhatsApp bot plugins. Use the cards above to download a tool or look up a command.
-
-### Try a browser tool
-
-Extract the entire ZIP and open the HTML file. Both interfaces are in Arabic and run without a local server.
-
-- **Explore a color** · Open `index.html` in [Explorer](./tools/README.md#explorer-en). Enter `#38BDF8` and use the contrast tab to compare black and white text against the same blue.
-- **Manage a GitHub project** · Open `orbit.html` in [Orbit](./tools/README.md#orbit-en). Connect with a personal access token and check the target branch and folder before uploading.
-
-### Add a bot command
-
-The [command reference](./plugins_social/README.md#english) covers Facebook, Instagram, Pinterest, Spotify and YouTube. Three plugins export a function and two export an object with `execute(ctx)`. Check the [host requirements](./plugins_social/README.md#integration-en) before copying a plugin into your bot.
+<a name="contributing"></a>
 
 ## المساهمة · Contributing
 
@@ -95,26 +130,13 @@ The [command reference](./plugins_social/README.md#english) covers Facebook, Ins
 
 [Open an issue](https://github.com/fix-git/fix-lab/issues/new) with the tool or command, steps to reproduce and expected result. Remove tokens and personal details from screenshots and logs.
 
-<details>
-<summary><strong>تاريخ النجوم · Star history</strong></summary>
-
-[![Star history for fix-git/fix-lab](https://api.star-history.com/svg?repos=fix-git/fix-lab&type=Date)](https://star-history.com/#fix-git/fix-lab&Date)
-
-[GitHub stargazers](https://github.com/fix-git/fix-lab/stargazers)
-
-</details>
-
 ---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-fix--git-24292f?logo=github)](https://github.com/fix-git)
-[![Telegram](https://img.shields.io/badge/Telegram-bmg__Inc-168bc4?logo=telegram&logoColor=white)](https://t.me/bmg_Inc)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Channel-138a54?logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M)
+Built with AI, reviewed and tested by hand.  
+طُوّرت المشاريع بمساعدة الذكاء الاصطناعي، وروجعت واختُبرت يدويًا.
 
-طُوّرت المشاريع بمساعدة الذكاء الاصطناعي، وروجعت واختُبرت يدويًا.  
-Built with AI, reviewed and tested by hand.
-
-[MIT © 2026 FIX](./LICENSE) · [العودة للأعلى ↑](#top) · [Back to top ↑](#top)
+[FIX](https://github.com/fix-git) · [MIT © 2026](./LICENSE) · [العودة للأعلى ↑](#top) · [Back to top ↑](#top)
 
 </div>

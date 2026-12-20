@@ -2,19 +2,27 @@
 
 <div align="center">
 
-<a href="../README.md"><img src="../docs/assets/mark.svg" width="72" alt="Fix Lab" /></a>
+<a href="../README.md"><img src="../docs/assets/mark.svg" width="120" alt="Fix Lab" /></a>
 
 # Browser Tools
 
-**مستكشف الألوان وإدارة مستودعات GitHub**  
-Color conversion · GitHub project management
+**Color Explorer · GitHub Manager**<br/>
+**Arabic UI · Runs in your browser**
 
-[الرئيسية](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Plugins](../plugins_social/README.md)
+[![Explorer 1](https://img.shields.io/badge/Explorer-v1-3979d3?logo=googlechrome&logoColor=white)](#explorer)
+[![Orbit 3.5](https://img.shields.io/badge/Orbit-v3.5-7459cd?logo=github)](#orbit)<br/>
+[![License MIT](https://img.shields.io/badge/License-MIT-007ec6)](../LICENSE)
+[![Report issue](https://img.shields.io/badge/GitHub-Report_issue-e05d62?logo=github)](https://github.com/fix-git/fix-lab/issues/new)
 
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=161b22)
 ![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161b22)
-[![MIT](https://img.shields.io/badge/License-MIT-079d73?style=flat-square)](../LICENSE)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)<br/>
+![GitHub API](https://img.shields.io/badge/GitHub_API-24292f?style=flat-square&logo=github)
+![CodeMirror](https://img.shields.io/badge/CodeMirror-bd2744?style=flat-square&logo=codemirror)
+![JSZip](https://img.shields.io/badge/JSZip-09886a?style=flat-square)<br/>
+<img src="../docs/assets/fix-lab.webp" width="100%" alt="Fix Lab" />
+
+[Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Plugins](../plugins_social/README.md)
 
 <table>
 <tr>
@@ -30,6 +38,7 @@ Color conversion · GitHub project management
 </td>
 </tr>
 </table>
+
 
 </div>
 
