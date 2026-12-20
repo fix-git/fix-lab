@@ -9,10 +9,24 @@
 **WhatsApp Bots · Media Search**<br/>
 **Downloads · Interactive Menus**
 
-[`5 plugins`](#integration)　[`16 commands & aliases`](#commands)　[`MIT`](../LICENSE)
+<a href="./youtube.js" title="YouTube"><img src="../docs/assets/social/youtube.svg" width="52" height="52" alt="YouTube" /></a>
+<a href="./instagram.js" title="Instagram"><img src="../docs/assets/social/instagram.svg" width="52" height="52" alt="Instagram" /></a>
+<a href="./facebook.js" title="Facebook"><img src="../docs/assets/social/facebook.svg" width="52" height="52" alt="Facebook" /></a>
+<a href="./spotify.js" title="Spotify"><img src="../docs/assets/social/spotify.svg" width="52" height="52" alt="Spotify" /></a>
+<a href="./pinterest.js" title="Pinterest"><img src="../docs/assets/social/pinterest.svg" width="52" height="52" alt="Pinterest" /></a>
 
-`Node.js` `Baileys` `Axios` `Jimp`<br/>
-`FFmpeg` `yt-dlp` `curl` `JSZip`
+[![5 plugins](https://img.shields.io/badge/Plugins-5-7c52cd)](#integration)
+[![16 commands and aliases](https://img.shields.io/badge/Commands-16_names-149e84)](#commands)
+[![License MIT](https://img.shields.io/badge/License-MIT-079d73)](../LICENSE)
+
+![Node.js](https://img.shields.io/badge/Node.js-328045?style=flat-square&logo=nodedotjs&logoColor=white)
+![Baileys](https://img.shields.io/badge/Baileys-108746?style=flat-square&logo=whatsapp&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+![Jimp](https://img.shields.io/badge/Jimp-126bb7?style=flat-square)<br/>
+![FFmpeg](https://img.shields.io/badge/FFmpeg-08884a?style=flat-square&logo=ffmpeg&logoColor=white)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-C82C31?style=flat-square&logo=youtube&logoColor=white)
+![curl](https://img.shields.io/badge/curl-146091?style=flat-square&logo=curl&logoColor=white)
+![JSZip](https://img.shields.io/badge/JSZip-7751bc?style=flat-square)
 
 [Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Tools](../tools/README.md)
 

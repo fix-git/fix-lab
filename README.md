@@ -9,12 +9,20 @@
 **Browser Tools · GitHub Projects**<br/>
 **WhatsApp Bots · Media Plugins**
 
-[`MIT`](./LICENSE)<br/>
-[`2 tools`](./tools/README.md)　[`5 plugins`](./plugins_social/README.md)　[`16 commands & aliases`](./plugins_social/README.md#commands)
+<a href="./plugins_social/youtube.js" title="YouTube"><img src="./docs/assets/social/youtube.svg" width="52" height="52" alt="YouTube" /></a>
+<a href="./plugins_social/instagram.js" title="Instagram"><img src="./docs/assets/social/instagram.svg" width="52" height="52" alt="Instagram" /></a>
+<a href="./plugins_social/facebook.js" title="Facebook"><img src="./docs/assets/social/facebook.svg" width="52" height="52" alt="Facebook" /></a>
+<a href="./plugins_social/spotify.js" title="Spotify"><img src="./docs/assets/social/spotify.svg" width="52" height="52" alt="Spotify" /></a>
+<a href="./plugins_social/pinterest.js" title="Pinterest"><img src="./docs/assets/social/pinterest.svg" width="52" height="52" alt="Pinterest" /></a>
 
-`JavaScript` `Node.js` `HTML5` `CSS`<br/>
-`GitHub API` `Axios` `FFmpeg`<br/>
-`CodeMirror` `Baileys` `Markdown`
+[![Stars](https://img.shields.io/github/stars/fix-git/fix-lab?style=flat&logo=github&color=2383e2)](https://github.com/fix-git/fix-lab/stargazers)
+[![Forks](https://img.shields.io/github/forks/fix-git/fix-lab?style=flat&color=7655ce)](https://github.com/fix-git/fix-lab/forks)
+[![License MIT](https://img.shields.io/badge/License-MIT-079d73)](./LICENSE)<br/>
+[![2 tools](https://img.shields.io/badge/Tools-2-2383e2)](./tools/README.md)
+[![5 plugins](https://img.shields.io/badge/Plugins-5-7c52cd)](./plugins_social/README.md)
+[![16 commands and aliases](https://img.shields.io/badge/Commands-16_names-149e84)](./plugins_social/README.md#commands)
+
+<img src="./docs/assets/stack.svg" width="316" alt="JavaScript, Node.js, HTML5, CSS, GitHub API, Axios, FFmpeg, CodeMirror, Baileys, Markdown" />
 
 [**العربية**](#العربية)　·　[**English**](#install-fix-lab)　·　[**Contributing**](#contributing)
 
@@ -36,7 +44,8 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 </td>
 <td width="210" align="center">
 <p><strong><a href="https://t.me/bmg_Inc">Channels</a></strong></p>
-<sub>Updates on<br/><a href="https://t.me/bmg_Inc">Telegram</a> &amp;<br/><a href="https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M">WhatsApp</a></sub>
+<a href="https://t.me/bmg_Inc"><img src="https://img.shields.io/badge/Telegram-168AC4?logo=telegram&amp;logoColor=white" alt="Telegram" /></a><br/>
+<a href="https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M"><img src="https://img.shields.io/badge/WhatsApp-108746?logo=whatsapp&amp;logoColor=white" alt="WhatsApp" /></a>
 </td>
 </tr>
 </table>
@@ -49,7 +58,11 @@ Fix Lab includes two browser tools and five WhatsApp bot plugins. Download a too
 
 **Supported platforms**
 
-<sub><a href="./plugins_social/facebook.js">Facebook</a> · <a href="./plugins_social/instagram.js">Instagram</a> · <a href="./plugins_social/pinterest.js">Pinterest</a> · <a href="./plugins_social/spotify.js">Spotify</a> · <a href="./plugins_social/youtube.js">YouTube</a></sub>
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](./plugins_social/facebook.js)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](./plugins_social/instagram.js)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white)](./plugins_social/pinterest.js)<br/>
+[![Spotify](https://img.shields.io/badge/Spotify-108746?style=flat-square&logo=spotify&logoColor=white)](./plugins_social/spotify.js)
+[![YouTube](https://img.shields.io/badge/YouTube-E62117?style=flat-square&logo=youtube&logoColor=white)](./plugins_social/youtube.js)
 
 [★ Stars](https://github.com/fix-git/fix-lab/stargazers) · [Star history](https://www.star-history.com/?repos=fix-git%2Ffix-lab&type=date&legend=top-left) · [Latest commits](https://github.com/fix-git/fix-lab/commits/main/) · [Issues](https://github.com/fix-git/fix-lab/issues)
 

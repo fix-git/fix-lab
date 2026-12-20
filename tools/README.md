@@ -9,10 +9,16 @@
 **Color Explorer · GitHub Manager**<br/>
 **Arabic UI · Runs in your browser**
 
-[`Explorer v1`](#explorer)　[`Orbit v3.5`](#orbit)　[`MIT`](../LICENSE)
+[![Explorer v1](https://img.shields.io/badge/Explorer-v1-087eb4)](#explorer)
+[![Orbit v3.5](https://img.shields.io/badge/Orbit-v3.5-6549ce)](#orbit)
+[![License MIT](https://img.shields.io/badge/License-MIT-079d73)](../LICENSE)
 
-`JavaScript` `HTML5` `CSS`<br/>
-`GitHub API` `CodeMirror` `JSZip`
+![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161b22)<br/>
+![GitHub API](https://img.shields.io/badge/GitHub_API-242931?style=flat-square&logo=github&logoColor=white)
+![CodeMirror](https://img.shields.io/badge/CodeMirror-C13B55?style=flat-square&logo=codemirror&logoColor=white)
+![JSZip](https://img.shields.io/badge/JSZip-7751bc?style=flat-square)
 
 [Fix Lab](../README.md)　·　[**العربية**](#العربية)　|　[**English**](#english)　·　[Plugins](../plugins_social/README.md)
 
@@ -21,12 +27,12 @@
 <td width="50%" align="center">
 <a href="#explorer"><strong>Explorer 1</strong></a><br/>
 <code>index.html</code><br/><br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">↓ ZIP · 13.4 KiB</a>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-13.4_KiB-087eb4" alt="Download Explorer ZIP · 13.4 KiB" /></a>
 </td>
 <td width="50%" align="center">
 <a href="#orbit"><strong>Orbit 3.5</strong></a><br/>
 <code>orbit.html</code><br/><br/>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">↓ ZIP · 239.7 KiB</a>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip"><img src="https://img.shields.io/badge/%E2%86%93_ZIP-239.7_KiB-6549ce" alt="Download Orbit ZIP · 239.7 KiB" /></a>
 </td>
 </tr>
 </table>
