@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**◇　🔬　◇**
+<img src="./docs/assets/microscope.webp" width="148" alt="Fix Lab microscope" />
 
 # Fix Lab
 

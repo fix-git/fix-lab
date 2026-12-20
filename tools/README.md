@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[**◇　🔬　◇**](../README.md)
+<a href="../README.md"><img src="../docs/assets/microscope.webp" width="148" alt="Fix Lab microscope" /></a>
 
 # Browser Tools
 
