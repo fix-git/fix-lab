@@ -1,26 +1,48 @@
-<a name="fix-lab"></a>
+<a name="top"></a>
 
 <div align="center">
 
-<img src="./docs/assets/fix-lab.webp" width="100%" alt="fix-lab — a little robot running a color experiment in space" />
+<img src="./docs/assets/mark.svg" width="98" alt="Fix Lab" />
 
-**أداتان للمتصفح وخمس إضافات للبوتات**  
-Two browser tools and five bot plugins
+# fix-lab
 
-[**العربية**](#العربية) &nbsp; · &nbsp; [**English**](#english)
+**أدوات للمتصفح وإضافات لبوتات واتساب**  
+**Browser tools · WhatsApp bot plugins**
 
-[![GitHub stars](https://img.shields.io/github/stars/fix-git/fix-lab?style=flat&logo=github&labelColor=171b32&color=86efcd)](https://github.com/fix-git/fix-lab/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/fix-git/fix-lab?style=flat&logo=github&labelColor=171b32&color=bca5ff)](https://github.com/fix-git/fix-lab/forks)
-[![MIT license](https://img.shields.io/badge/license-MIT-89dfff?labelColor=171b32)](./LICENSE)
+[**العربية**](#العربية)　|　[**English**](#english)
 
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip"><img src="./docs/assets/explorer.svg" width="208" alt="Download Explorer 1 (ZIP)" /></a>
-<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip"><img src="./docs/assets/orbit.svg" width="208" alt="Download Orbit 3.5 (ZIP)" /></a>
-<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="208" alt="Browse the five Node.js plugins" /></a>
+[![Stars](https://img.shields.io/github/stars/fix-git/fix-lab?logo=github&color=2383e2)](https://github.com/fix-git/fix-lab/stargazers)
+[![Forks](https://img.shields.io/github/forks/fix-git/fix-lab?color=7655ce)](https://github.com/fix-git/fix-lab/forks)
+[![License MIT](https://img.shields.io/badge/license-MIT-079d73)](./LICENSE)  
+[![Last commit](https://img.shields.io/github/last-commit/fix-git/fix-lab?logo=git&logoColor=white&color=087ec1)](https://github.com/fix-git/fix-lab/commits/main/)
+[![Issues](https://img.shields.io/github/issues/fix-git/fix-lab?color=5064d9)](https://github.com/fix-git/fix-lab/issues)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-171b32?logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-171b32?logo=html5)
-![CSS](https://img.shields.io/badge/CSS-171b32?logo=css&logoColor=89dfff)
-![Node.js](https://img.shields.io/badge/Node.js-171b32?logo=nodedotjs&logoColor=86efcd)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161b22)
+![Node.js](https://img.shields.io/badge/Node.js-328045?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-D74420?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+<img src="./docs/assets/fix-lab.webp" width="100%" alt="Fix Lab · ثعلب أبيض بسماعات أمام لوحة مفاتيح تحت سماء مرصعة بالنجوم" />
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="./tools/README.md#explorer"><img src="./docs/assets/explorer.svg" width="46" alt="" /><br/><strong>Explorer</strong></a><br/>
+الألوان<br/>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip">↓ ZIP · v1</a>
+</td>
+<td align="center" width="33%">
+<a href="./tools/README.md#orbit"><img src="./docs/assets/orbit.svg" width="46" alt="" /><br/><strong>Orbit</strong></a><br/>
+مستودعات<br/>
+<a href="https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip">↓ ZIP · v3.5</a>
+</td>
+<td align="center" width="33%">
+<a href="./plugins_social/README.md"><img src="./docs/assets/plugins.svg" width="46" alt="" /><br/><strong>Plugins</strong></a><br/>
+إضافات<br/>
+<a href="./plugins_social/README.md#commands">5 plugins</a>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -28,105 +50,71 @@ Two browser tools and five bot plugins
 
 ## العربية
 
-### أدوات المتصفح
+يجمع **fix-lab** أداتين تعملان من المتصفح وخمس إضافات يمكنك دمجها في بوت واتساب. اختر ما تريد تجربته من الجدول أعلاه.
 
-حمّل الأداة وفكّ الضغط عن المجلد كاملًا، ثم افتح ملف HTML في متصفحك. تعمل الأداتان دون خادم محلي.
+### جرّب أداة في المتصفح
 
-**[تحميل Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) · مستكشف الألوان**
+نزّل ملف ZIP وفكّ الضغط عنه بالكامل. لا تحتاج إلى تثبيت Node.js لتشغيل الأداتين.
 
-افتح `index.html` وأدخل `#36E4BC`. ستجد القيمة `rgb(54, 228, 188)` في تبويب صيغ CSS. افتح **التباين** لمقارنة وضوح النص الأبيض والأسود على هذا اللون، أو **التناغم** لاختيار ألوان تتماشى معه.
+- **للألوان** · افتح `index.html` في [Explorer](./tools/README.md#explorer) وأدخل `#38BDF8`. جرّب تبويب **التباين** لتعرف أيهما أوضح على هذا اللون، النص الأبيض أم الأسود.
+- **لمشاريع GitHub** · افتح `orbit.html` في [Orbit](./tools/README.md#orbit)، ثم اربط حسابك برمز وصول شخصي. راجع الفرع والوجهة قبل رفع الملفات.
 
-**[تحميل Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) · إدارة مستودعات GitHub**
+### أضف أمرًا إلى البوت
 
-افتح `orbit.html` وانتقل إلى **الإعداد**. أدخل رمز وصول شخصيًا من GitHub واضغط **تحقق**، ثم اختر المستودع. يمكنك رفع مجلد، وتعديل الملفات، ومتابعة طلبات السحب والبلاغات والإصدارات.
+تدعم الإضافات [فيسبوك](./plugins_social/facebook.js) و[إنستغرام](./plugins_social/instagram.js) و[بنترست](./plugins_social/pinterest.js) و[سبوتيفاي](./plugins_social/spotify.js) و[يوتيوب](./plugins_social/youtube.js).
 
 > [!IMPORTANT]
-> يحتاج Orbit إلى اتصال بالإنترنت. احتفظ برمز الوصول لنفسك واحذفه من أي لقطة شاشة قبل مشاركتها.
+> تحتاج الإضافات إلى بوت مضيف. ثلاث منها تصدّر دالة، واثنتان تصدّران كائنًا فيه `execute(ctx)`. راجع [متطلبات الدمج](./plugins_social/README.md#integration) قبل نسخ الملفات.
 
-[دليل الأداتين](./tools/README.md)
-
-### إضافات البوت
-
-اختر الإضافة التي تحتاجها واربطها ببوت متوافق مع Node.js. يفتح اسم كل منصة ملف الإضافة، ويعرض الجدول أمرًا واحدًا لكل منها.
-
-| الإضافة | الأمر ووظيفته |
-| --- | --- |
-| [Facebook](./plugins_social/facebook.js) | `fbdl` لتنزيل فيديو من رابط |
-| [Instagram](./plugins_social/instagram.js) | `انستا` لاستخراج الوسائط من رابط |
-| [Pinterest](./plugins_social/pinterest.js) | `بنترست` للبحث بالكلمات أو فتح رابط منشور |
-| [Spotify](./plugins_social/spotify.js) | `سبوتي` للبحث عن أغنية |
-| [YouTube](./plugins_social/youtube.js) | `yt` لعرض الجودات واختيار إحداها للتنزيل |
-
-<details>
-<summary><strong>ما الذي يحتاجه البوت لتشغيل الإضافات؟</strong></summary>
-
-تحتاج هذه الإضافات إلى بوت مضيف لا يتضمّنه المستودع. راجع طريقة تسجيل الأوامر في بوتك ووفّر الملفات التي تستوردها الإضافة أو عدّل مساراتها.
-
-- تعتمد إضافتا فيسبوك وإنستغرام على `../core/theme.js`.
-- تعتمد إضافتا سبوتيفاي ويوتيوب على `../services/interactive.js`.
-- تستخدم إضافة بنترست حزمتَي `axios` و`@whiskeysockets/baileys`، وتستخدم إضافة سبوتيفاي `axios` و`jimp`.
-- قد تحتاج إلى `yt-dlp` أو `ffmpeg` أو `curl` في مسار تشغيل البوت حسب الإضافة.
-
-</details>
-
-[دليل الإضافات والأوامر](./plugins_social/README.md) · [الإبلاغ عن مشكلة](https://github.com/fix-git/fix-lab/issues/new)
+[دليل الأدوات](./tools/README.md#العربية) · [جدول الأوامر](./plugins_social/README.md#commands) · [الإبلاغ عن مشكلة](https://github.com/fix-git/fix-lab/issues/new)
 
 </div>
 
 ## English
 
-### Browser tools
+**fix-lab** brings together two browser tools and five WhatsApp bot plugins. Use the cards above to download a tool or look up a command.
 
-Download a ZIP, extract the entire folder and open the HTML file in your browser. Both tools have Arabic interfaces and run without a local server.
+### Try a browser tool
 
-**[Download Explorer 1](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/explorer.1.zip) · Color explorer**
+Extract the entire ZIP and open the HTML file. Both interfaces are in Arabic and run without a local server.
 
-Open `index.html` and enter `#36E4BC`. The CSS tab shows `rgb(54, 228, 188)`. Use **التباين** (contrast) to compare black and white text against the color, or **التناغم** (harmony) to find matching colors.
+- **Explore a color** · Open `index.html` in [Explorer](./tools/README.md#explorer-en). Enter `#38BDF8` and use the contrast tab to compare black and white text against the same blue.
+- **Manage a GitHub project** · Open `orbit.html` in [Orbit](./tools/README.md#orbit-en). Connect with a personal access token and check the target branch and folder before uploading.
 
-**[Download Orbit 3.5](https://github.com/fix-git/fix-lab/raw/refs/heads/main/tools/orbit.3.5.zip) · GitHub project manager**
+### Add a bot command
 
-Open `orbit.html`. In **الإعداد** (setup), enter a GitHub personal access token and click **تحقق** (verify), then select a repository. You can upload a folder, edit files and manage pull requests, issues and releases.
+The [command reference](./plugins_social/README.md#english) covers Facebook, Instagram, Pinterest, Spotify and YouTube. Three plugins export a function and two export an object with `execute(ctx)`. Check the [host requirements](./plugins_social/README.md#integration-en) before copying a plugin into your bot.
 
-> [!IMPORTANT]
-> Orbit needs an internet connection. Keep your token private and remove it from screenshots before sharing them.
+## المساهمة · Contributing
 
-[Read the tools guide](./tools/README.md)
+<div dir="rtl">
 
-### Bot plugins
+عند [فتح بلاغ](https://github.com/fix-git/fix-lab/issues/new)، اذكر اسم الأداة أو الأمر، وخطوات تكرار المشكلة، والنتيجة المتوقعة. احذف أي رمز وصول أو بيانات شخصية من الصور والسجلات.
 
-Pick a plugin to integrate into a compatible Node.js bot. Each platform links to its source file. The table shows one supported command per plugin.
+</div>
 
-| Plugin | Command and action |
-| --- | --- |
-| [Facebook](./plugins_social/facebook.js) | `fbdl` downloads a linked video |
-| [Instagram](./plugins_social/instagram.js) | `انستا` extracts media from a link |
-| [Pinterest](./plugins_social/pinterest.js) | `pinterest` searches by keyword or opens a Pin |
-| [Spotify](./plugins_social/spotify.js) | `spotify` searches for a track |
-| [YouTube](./plugins_social/youtube.js) | `yt` lists video qualities for download |
+[Open an issue](https://github.com/fix-git/fix-lab/issues/new) with the tool or command, steps to reproduce and expected result. Remove tokens and personal details from screenshots and logs.
 
 <details>
-<summary><strong>What does my bot need?</strong></summary>
+<summary><strong>تاريخ النجوم · Star history</strong></summary>
 
-The host bot is not included. Check how your bot registers commands and supply the missing modules or adapt the imports.
+[![Star history for fix-git/fix-lab](https://api.star-history.com/svg?repos=fix-git/fix-lab&type=Date)](https://star-history.com/#fix-git/fix-lab&Date)
 
-- Facebook and Instagram import `../core/theme.js`.
-- Spotify and YouTube import `../services/interactive.js`.
-- Pinterest uses `axios` and `@whiskeysockets/baileys`. Spotify uses `axios` and `jimp`.
-- Depending on the plugin, make `yt-dlp`, `ffmpeg` or `curl` available on the bot’s `PATH`.
+[GitHub stargazers](https://github.com/fix-git/fix-lab/stargazers)
 
 </details>
-
-[Plugin guide and commands](./plugins_social/README.md) · [Report an issue](https://github.com/fix-git/fix-lab/issues/new)
 
 ---
 
 <div align="center">
 
-**[FIX](https://github.com/fix-git) · [MIT License](./LICENSE)**
+[![GitHub](https://img.shields.io/badge/GitHub-fix--git-24292f?logo=github)](https://github.com/fix-git)
+[![Telegram](https://img.shields.io/badge/Telegram-bmg__Inc-168bc4?logo=telegram&logoColor=white)](https://t.me/bmg_Inc)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Channel-138a54?logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb82GRL0AgW61X3c3d0M)
 
 طُوّرت المشاريع بمساعدة الذكاء الاصطناعي، وروجعت واختُبرت يدويًا.  
 Built with AI, reviewed and tested by hand.
 
-[العودة للأعلى ↑](#fix-lab) · [Back to top ↑](#fix-lab)
+[MIT © 2026 FIX](./LICENSE) · [العودة للأعلى ↑](#top) · [Back to top ↑](#top)
 
 </div>

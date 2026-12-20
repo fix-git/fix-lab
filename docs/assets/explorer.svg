@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="208" height="68" viewBox="0 0 208 68">
-  <title>Explorer · v1  /  ZIP</title>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="0.35">
-      <stop stop-color="#104247"/>
-      <stop offset="1" stop-color="#0b1026"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="206" height="66" rx="13" fill="url(#bg)" stroke="#80fcd0" stroke-opacity=".55"/>
-  <circle cx="32" cy="27" r="11" fill="#fd82c4"/><circle cx="25" cy="39" r="11" fill="#47d8ff"/><circle cx="39" cy="39" r="11" fill="#6fffd1"/><path d="M32 30.5a11 11 0 0 1 4 7 11 11 0 0 1-8 0 11 11 0 0 1 4-7" fill="white"/>
-  <text x="64" y="31" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff">Explorer</text>
-  <text x="65" y="49" font-family="monospace" font-size="11" letter-spacing="1" fill="#80fcd0">v1  /  ZIP</text>
-  <path d="M178 25v13m-6-6 6 6 6-6m-14 11h16" fill="none" stroke="#80fcd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <title>Explorer</title>
+  <g stroke-width="11" fill="none" transform="rotate(-90 40 40)">
+    <circle cx="40" cy="40" r="28" stroke="#3b82f6"/>
+    <circle cx="40" cy="40" r="28" stroke="#8b5cf6" stroke-dasharray="144 176"/>
+    <circle cx="40" cy="40" r="28" stroke="#f472b6" stroke-dasharray="116 176"/>
+    <circle cx="40" cy="40" r="28" stroke="#fbbf24" stroke-dasharray="87 176"/>
+    <circle cx="40" cy="40" r="28" stroke="#2dd4bf" stroke-dasharray="58 176"/>
+    <circle cx="40" cy="40" r="28" stroke="#38bdf8" stroke-dasharray="29 176"/>
+  </g>
+  <path fill="#38bdf8" d="M40 23 44 36 57 40 44 44 40 57 36 44 23 40 36 36Z"/>
 </svg>
