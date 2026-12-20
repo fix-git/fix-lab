@@ -1,6 +1,6 @@
 // plugins_ai/gptfree.js
 
-
+ /*
  * GPTFree - Free AI Chat Plugin
  * Developer: Fix/Bmg
  * WhatsApp Channel :
@@ -9,6 +9,7 @@
  * [ https://t.me/bmg_Inc ]
  * GitHub :
  * [ https://github.com/fix-git ]
+ */
 
 import axios from 'axios';
 
